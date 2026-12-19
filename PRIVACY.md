@@ -37,6 +37,6 @@ If the game starts handling information differently, this notice will be updated
 
 ## Questions
 
-For contact information, visit the [Contact section of Jessamy Huang's portfolio](https://jessamyh.com/#contact).
+For questions about this notice, [open an issue](https://github.com/JessamyH/jh-bedtime-dream-anna-doc/issues). Issues are public, so please don't include personal details.
 
 [Back to the overview](README.md)
