@@ -37,6 +37,6 @@ Also on the web at [dream.jessamyh.com](https://dream.jessamyh.com/).
 
 ---
 
-[Privacy notice](PRIVACY.md) · Questions or feedback: see the [Contact section of Jessamy Huang's portfolio](https://jessamyh.com/#contact).
+[Privacy notice](PRIVACY.md) · Questions or feedback: [open an issue](https://github.com/JessamyH/jh-bedtime-dream-anna-doc/issues).
 
 © 2026 Jessamy Huang. All rights reserved. This repository is a public showcase. Please ask permission before reproducing or redistributing the stories, artwork, music or screenshots.
